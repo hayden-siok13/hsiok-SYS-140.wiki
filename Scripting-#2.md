@@ -1,0 +1,3 @@
+Objective: The objective of this lab was to get experience putting together and working with scripts in the Linux operating system. In this lab we were not creating scripts but running scripts that have already been made by other people. In this lab we used Bash and Python which are common scripting languages in Linux. 
+
+Bash: It is the default shell for most varieties of Linux. Each bash script is started with something called a "shebang", "#!", which is 
